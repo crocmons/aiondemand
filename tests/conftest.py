@@ -9,6 +9,8 @@ from aiod import config
 import aiod.authentication.authentication as authentication
 
 
+import utils.transport
+import utils.session
 @pytest.fixture(autouse=True)
 def setup_test_configuration(request):
     if "server" in request.keywords:
